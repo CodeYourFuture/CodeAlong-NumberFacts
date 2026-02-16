@@ -1,0 +1,46 @@
+body {
+    background-color: #333;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #007bff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+h1 {
+    margin-top: 0;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    border: none;
+    box-sizing: border-box; /* Чтобы padding не раздувал ширину */
+}
+
+#fact {
+    display: none; /* Скрыт, пока нет числа */
+    margin-top: 20px;
+}
+
+#factText {
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
